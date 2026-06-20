@@ -7,6 +7,10 @@ Papers about **De novo Drug Design :pill:**
 **Please feel free to add good, related papers. If there is any error about links, don't hesitate to pull!**
 
 
+2025
+----
+* [arXiv 2025] **Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking** [[Paper]](https://arxiv.org/abs/2510.14586) [[Code]](https://github.com/LigandPro/Matcha)
+
 2023
 ----
 * [AAAI 2023] **MDM: Molecular Diffusion Model for 3D Molecule Generation** [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/25639) [[Code]](https://github.com/tencent-ailab/MDM)
